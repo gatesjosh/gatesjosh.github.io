@@ -42,7 +42,7 @@ social:
     # - https://github.com/username # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    linkedin: https://www.linkedin.com/in/joshgates/
+    - https://www.linkedin.com/in/joshgates/
 
 # Site Verification Settings
 webmaster_verifications:
